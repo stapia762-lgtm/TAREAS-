@@ -1,8 +1,13 @@
 #EVALUACION EN CONTACTO CON EL DOCENTE
+
 SANTIAGO TAPIA
+
 13/12/2026
+
 PROYECTO GENERADOR SEGURO DE CONTRASEÑAS
+
 INTRODUCCION.
+
 En la actualidad, la tecnología forma parte fundamental de nuestra vida cotidiana, especialmente en el uso de plataformas digitales, redes sociales, aplicaciones y servicios en línea. Debido a esto, la protección de la información personal se ha convertido en una necesidad importante, ya que muchas personas utilizan contraseñas fáciles de recordar, pero también fáciles de adivinar, lo que puede poner en riesgo la seguridad de sus cuentas y datos personales.
 
 Ante esta problemática, desarrollé el proyecto denominado Generador Seguro de Contraseñas, utilizando el lenguaje de programación Python y el entorno de desarrollo Visual Studio Code. Este programa tiene como finalidad facilitar la creación de contraseñas aleatorias y personalizadas, permitiendo al usuario seleccionar la longitud y los tipos de caracteres que desea incorporar, como letras mayúsculas, letras minúsculas, números y caracteres especiales.
@@ -16,9 +21,11 @@ Con este proyecto busco demostrar cómo la programación puede convertirse en un
 Objetivos del proyecto
 
 Objetivo general:
+
 Desarrollar un programa generador seguro de contraseñas mediante el lenguaje de programación Python, que permita crear claves aleatorias y personalizadas a través de diferentes opciones de configuración, contribuyendo a fortalecer la seguridad de las cuentas digitales y a reducir el uso de contraseñas débiles o fáciles de adivinar.
 
 Objetivos específicos:
+
 1. Diseñar y desarrollar un programa en Python que facilite la generación automática de contraseñas seguras.
 
 2. Implementar opciones que permitan al usuario seleccionar la longitud de la contraseña, dentro de un rango establecido de 8 a 64 caracteres.
@@ -42,15 +49,18 @@ El programa Generador Seguro de Contraseñas fue desarrollado en Python y está 
 A continuación, explico sus principales funcionalidades:
 
 Importación de bibliotecas
+
 Al inicio del código se utilizan dos bibliotecas:
 - secrets: permite seleccionar valores aleatorios mediante mecanismos adecuados para aplicaciones relacionadas con la seguridad informática.
 - string: proporciona conjuntos de caracteres, como letras mayúsculas, letras minúsculas y números.
 Estas bibliotecas facilitan el proceso de generación de contraseñas sin necesidad de definir manualmente todos los caracteres disponibles.
 
 Función para seleccionar opciones
+
 Mediante la función seleccionar_opcion(mensaje) el programa solicita al usuario que responda preguntas indicando si desea incluir determinadas categorías de caracteres.
 
 Esta función utiliza:
+
 - input(): permite recibir información del usuario.
 - strip(): elimina espacios innecesarios.
 - lower(): convierte la respuesta a minúsculas.
@@ -59,9 +69,11 @@ Esta función utiliza:
 De esta manera, el programa evita aceptar respuestas incorrectas y facilita la interacción con el usuario.
 
 Función para generar contraseñas
+
 La función generar_contrasena() constituye la parte principal del proyecto, porque se encarga de construir la contraseña de acuerdo con las preferencias seleccionadas.
 
 Su funcionamiento consiste en:
+
 1. Recibir la longitud deseada y las categorías de caracteres seleccionadas.
 2. Crear un conjunto de caracteres disponibles.
 3. Seleccionar al menos un carácter de cada categoría elegida.
@@ -73,6 +85,7 @@ Para realizar este proceso se utilizan instrucciones como secrets.choice(), que 
 Esta funcionalidad garantiza que las categorías seleccionadas estén representadas en la contraseña generada.
 
 Validación de la longitud de la contraseña
+
 El programa solicita al usuario que ingrese la cantidad de caracteres que desea utilizar.
 
 Se establece un rango permitido de entre 8 y 64 caracteres. Para controlar este dato se utilizan estructuras if, try y except.
@@ -82,6 +95,7 @@ Si el usuario introduce una longitud fuera del rango establecido o escribe un da
 Esto permite evitar errores y garantizar que la longitud ingresada cumpla con las condiciones establecidas.
 
 Selección de los tipos de caracteres
+
 El programa permite personalizar las contraseñas mediante cuatro categorías:
 - Letras mayúsculas: A, B, C, D.
 - Letras minúsculas: a, b, c, d.
@@ -97,6 +111,7 @@ El resultado se presenta en pantalla mediante la instrucción print(), mostrando
 Esta funcionalidad permite que el usuario obtenga rápidamente una contraseña personalizada sin tener que inventarla manualmente.
 
 Generación de nuevas contraseñas
+
 Finalmente, el programa pregunta al usuario si desea generar otra contraseña.
 
 Mediante un ciclo while True, el sistema puede repetir el proceso de generación sin necesidad de cerrar y volver a ejecutar el programa.
