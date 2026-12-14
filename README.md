@@ -148,6 +148,7 @@ Este proyecto también busca crear conciencia sobre la importancia de utilizar c
 Mediante este proyecto demuestro que los conocimientos adquiridos en programación pueden utilizarse para desarrollar herramientas que respondan a necesidades reales de la sociedad. Además, permite comprender la relación que existe entre la tecnología, la seguridad informática y la protección de datos.
 
 Beneficios que aporta mi programa a la sociedad
+
 Considero que los principales beneficios de mi proyecto son:
 - Facilita la creación de contraseñas aleatorias.
 - Permite personalizar las claves según las preferencias del usuario.
@@ -157,12 +158,15 @@ Considero que los principales beneficios de mi proyecto son:
 - Demuestra cómo una herramienta desarrollada con programación puede ayudar a resolver problemas cotidianos.
 
 Reflexión 
+
 Desde mi perspectiva, el desarrollo de este programa me permitió comprender que la tecnología no solamente sirve para crear aplicaciones complejas o automatizar grandes procesos, sino también para desarrollar soluciones sencillas que pueden generar beneficios en la vida cotidiana.
 
 Aunque mi programa es una herramienta básica y no garantiza por sí solo la seguridad completa de las cuentas digitales, representa un aporte para fomentar mejores prácticas de protección de información.
 
 También comprendí que, como futuro profesional del área de Ciencia de Datos, es importante desarrollar soluciones tecnológicas considerando no solamente su funcionamiento, sino también su utilidad, seguridad y beneficio para la sociedad.
-5. Conclusión general del desarrollo del proyecto
+
+Conclusión general del desarrollo del proyecto
+
 El desarrollo de mi proyecto Generador Seguro de Contraseñas me permitió poner en práctica los conocimientos adquiridos durante mi formación académica, especialmente en el uso del lenguaje de programación Python. A través de este trabajo aprendí a utilizar variables, funciones, estructuras condicionales, ciclos repetitivos y bibliotecas especializadas para desarrollar un programa que responde a una necesidad relacionada con la seguridad informática.
 
 Asimismo, comprendí la importancia de planificar y organizar un proyecto antes de comenzar a programar, mediante la identificación del problema, el establecimiento de objetivos y la elaboración de diagramas funcionales y de arquitectura.
